@@ -10,19 +10,19 @@
 
 
 
-<a href="https://github.com"><img src="https://shields.io" alt="Awesome"/></a><a href="https://discord.gg"><img src="https://shields.io" alt="Discord" /></a>
+<a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
 
-[![Awesome](https://awesome.re)](https://github.com)
+[![Awesome](https://awesome.re/badge.svg)](https://github.com/ishandutta2007/Awesome-Awesome-Awesome)
 
-[![GitHub_Stars](https://shields.io)](https://github.com)
+[![GitHub_Stars](https://img.shields.io/github/stars/ishandutta2007/Awesome-Bookkeeping-Services?style=social)](https://github.com/ishandutta2007/Awesome-Bookkeeping-Services/stargazers)
 
-[![GitHub forks](https://shields.io)](https://github.com)
+[![GitHub forks](https://img.shields.io/github/forks/ishandutta2007/Awesome-Bookkeeping-Services?style=social)](https://github.com/ishandutta2007/Awesome-Bookkeeping-Services/network/members)
 
-[![Contributions Welcome](https://shields.io)](CONTRIBUTING.md)
+[![Contributions Welcome](https://img.shields.io/badge/contributions-welcome-brightgreen.svg?style=flat)](CONTRIBUTING.md)
 
-[![License: MIT](https://shields.io)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-<a href="https://github.com"><img alt="GitHub followers" src="https://shields.io" /></a>
+<a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 
 
 
@@ -175,6 +175,22 @@ Below is a curated list of open-source bookkeeping, double-entry accounting, and
 | **[Gnucash/gnucash](https://github.com/Gnucash/gnucash)** | [![GitHub Stars](https://img.shields.io/github/stars/Gnucash/gnucash?style=social&color=white)](https://github.com/Gnucash/gnucash/stargazers) | Cross-platform desktop double-entry accounting software for personal and small-business bookkeeping. | C, C++, GTK (GPL-2.0+) |
 | **[simonmichael/hledger](https://github.com/simonmichael/hledger)** | [![GitHub Stars](https://img.shields.io/github/stars/simonmichael/hledger?style=social&color=white)](https://github.com/simonmichael/hledger/stargazers) | Robust, cross-platform plain-text accounting tool with CLI, TUI, and web interfaces. | Haskell (GPL-3.0) |
 | **[beancount/fava](https://github.com/beancount/fava)** | [![GitHub Stars](https://img.shields.io/github/stars/beancount/fava?style=social&color=white)](https://github.com/beancount/fava/stargazers) | Modern web interface for Beancount featuring interactive balance sheets, income statements, and charts. | Python, TypeScript (MIT) |
+
+---
+
+## 📈 Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Bookkeeping-Services&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Bookkeeping-Services&type=date&legend=top-left)
+
+---
+
+## 💖 Support
+
+Thank you for exploring **Awesome Bookkeeping Services**! 🙏 If you found this directory helpful, please consider:
+- ⭐ **Starring** this repository
+- 🍴 **Forking** and contributing new bookkeeping tools or updates
+- 📢 **Sharing** it with founders, finance teams, and developers
+- ☕ **Buying a coffee** via the [GitHub Sponsors Dashboard](https://github.com/sponsors/ishandutta2007)
 
 ---
 
