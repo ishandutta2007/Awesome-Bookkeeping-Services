@@ -1,6 +1,8 @@
 # Awesome-Bookkeeping-Services
 
-## Top Bookkeeping Services & Automated Accounting Ecosystem
+![Awesome Bookkeeping Services Banner](assets/banner.svg)
+
+## Top Bookkeeping Services, Automated Accounting & Open-Source Ledger Ecosystem
 
 
 
@@ -118,7 +120,7 @@ This repository tracks the end-to-end bookkeeping and double-entry accounting st
 
 
 
-> The global bookkeeping and accounting services market exceeds **$60 billion** annually and is rapidly consolidating around **AI-assisted bookkeeping** and **vertical-specific financial operations**. Venture-backed startups rely on **Pilot**, **Kruze Consulting**, and **Zeni** for GAAP accrual books, R&D tax credits, and board reporting; e-commerce brands adopt **Finaloop** for automated Shopify/Amazon COGS and inventory accounting; accounting firms white-label **Botkeeper**; and SMBs turn to **QuickBooks Live**, **Bench**, **Bookkeeper360**, **Xendoo**, and **Merritt**—while developers and privacy-conscious operators build on **Beancount**, **hledger**, **Firefly III**, and **Akaunting**.
+> The global bookkeeping and accounting services market exceeds **$60 billion** annually and is **moderately fragmented**: while large incumbents like Intuit hold significant SMB market share, the sector is not winner-take-all and supports specialized venture-backed players and open-source ledgers. Venture-backed startups rely on **Pilot**, **Kruze Consulting**, and **Zeni** for GAAP accrual books, R&D tax credits, and board reporting; e-commerce brands adopt **Finaloop** for automated Shopify/Amazon COGS and inventory accounting; accounting firms white-label **Botkeeper**; and SMBs turn to **QuickBooks Live**, **Bench**, **Bookkeeper360**, **Xendoo**, and **Merritt**—while developers and privacy-conscious operators build on **Odoo**, **ERPNext**, **Firefly III**, **Actual Budget**, **Beancount**, **hledger**, and **Akaunting**.
 
 
 
@@ -151,3 +153,35 @@ Below is a detailed comparison of commercial bookkeeping services and AI-powered
 | **[Finaloop](https://finaloop.com)** | **~$100M+ Valuation** ($55M+ raised, Series A) | 🛒 Real-time automated accounting and bookkeeping service purpose-built for e-commerce and DTC brands with native SKU-level COGS, inventory, and payout reconciliation. | Real-Time Accrual & Cash; Shopify, Amazon, Walmart, Stripe, PayPal, TikTok Shop | **$199/month** (Starter e-commerce tier); scales by annual gross merchandise revenue | **14-day free trial** with live real-time e-commerce P&L and balance sheet sync |
 
 | **[Kruze Consulting](https://kruzeconsulting.com)** | **Bootstrapped / Profitable** ($15B+ in VC funding raised by clients) | 💼 Specialized CPA, bookkeeping, tax, and fractional CFO firm built exclusively for venture-funded seed to Series C startups (Delaware C-Corps). | GAAP Accrual; QuickBooks Online, Gusto, Rippling, Brex, Ramp, Stripe | **$600/month** (Seed-stage monthly bookkeeping; scales with monthly expenses & headcount) | **No permanent free tier**; free startup tax & bookkeeping consultation |
+
+---
+
+## 🛠️ Open-Source GitHub Projects
+
+Below is a curated list of open-source bookkeeping, double-entry accounting, and plain-text ledger repositories, **sorted by GitHub stars (descending)**:
+
+### Top Open-Source Repositories (Ranked by Stars)
+
+| Repository | Stars | Category & Focus | Tech Stack & License |
+|:---|:---|:---|:---|
+| **[odoo/odoo](https://github.com/odoo/odoo)** | [![GitHub Stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers) | Full-featured open-source ERP & double-entry accounting suite with invoicing, bank sync, and financial reporting. | Python, PostgreSQL (LGPL-3.0) |
+| **[paperless-ngx/paperless-ngx](https://github.com/paperless-ngx/paperless-ngx)** | [![GitHub Stars](https://img.shields.io/github/stars/paperless-ngx/paperless-ngx?style=social&color=white)](https://github.com/paperless-ngx/paperless-ngx/stargazers) | Community-supported document management & OCR pipeline for receipts, invoices, and bookkeeping records. | Python, Django, Angular (GPL-3.0) |
+| **[frappe/erpnext](https://github.com/frappe/erpnext)** | [![GitHub Stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers) | Open-source ERP with full general ledger, accounts payable/receivable, multi-currency, and tax compliance. | Python, JS, MariaDB (GPL-3.0) |
+| **[actualbudget/actual](https://github.com/actualbudget/actual)** | [![GitHub Stars](https://img.shields.io/github/stars/actualbudget/actual?style=social&color=white)](https://github.com/actualbudget/actual/stargazers) | Local-first personal & small-business envelope budgeting and ledger tool with bank sync support. | TypeScript, React, SQLite (MIT) |
+| **[firefly-iii/firefly-iii](https://github.com/firefly-iii/firefly-iii)** | [![GitHub Stars](https://img.shields.io/github/stars/firefly-iii/firefly-iii?style=social&color=white)](https://github.com/firefly-iii/firefly-iii/stargazers) | Self-hosted double-entry personal & small-business finance manager with rules, budgets, and CSV/OFX import. | PHP, Laravel (AGPL-3.0) |
+| **[akaunting/akaunting](https://github.com/akaunting/akaunting)** | [![GitHub Stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers) | Free, open-source online accounting software for small businesses with invoicing, expense tracking, and client portal. | PHP, Laravel, Vue.js (GPL-3.0) |
+| **[ledger/ledger](https://github.com/ledger/ledger)** | [![GitHub Stars](https://img.shields.io/github/stars/ledger/ledger?style=social&color=white)](https://github.com/ledger/ledger/stargazers) | Powerful double-entry plain-text accounting CLI engine supporting arbitrary currencies and commodities. | C++ (BSD-3-Clause) |
+| **[beancount/beancount](https://github.com/beancount/beancount)** | [![GitHub Stars](https://img.shields.io/github/stars/beancount/beancount?style=social&color=white)](https://github.com/beancount/beancount/stargazers) | Double-entry plain-text accounting language and Python toolkit with strict balance assertions and reporting. | Python (GPL-2.0) |
+| **[Gnucash/gnucash](https://github.com/Gnucash/gnucash)** | [![GitHub Stars](https://img.shields.io/github/stars/Gnucash/gnucash?style=social&color=white)](https://github.com/Gnucash/gnucash/stargazers) | Cross-platform desktop double-entry accounting software for personal and small-business bookkeeping. | C, C++, GTK (GPL-2.0+) |
+| **[simonmichael/hledger](https://github.com/simonmichael/hledger)** | [![GitHub Stars](https://img.shields.io/github/stars/simonmichael/hledger?style=social&color=white)](https://github.com/simonmichael/hledger/stargazers) | Robust, cross-platform plain-text accounting tool with CLI, TUI, and web interfaces. | Haskell (GPL-3.0) |
+| **[beancount/fava](https://github.com/beancount/fava)** | [![GitHub Stars](https://img.shields.io/github/stars/beancount/fava?style=social&color=white)](https://github.com/beancount/fava/stargazers) | Modern web interface for Beancount featuring interactive balance sheets, income statements, and charts. | Python, TypeScript (MIT) |
+
+---
+
+## 🤝 How to Contribute
+
+Contributions are welcome! Please open a pull request or issue to add new bookkeeping services, update pricing/metrics, or suggest open-source accounting tools.
+
+## ⚖️ Disclaimer
+
+Pricing, valuations, and feature sets are subject to change. Always verify current terms directly with each provider.
